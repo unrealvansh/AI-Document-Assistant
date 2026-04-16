@@ -1,0 +1,29 @@
+# Environments
+.env
+.venv
+venv/
+venv
+ENV/
+env/
+
+# Python caching
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# IDEs
+.vscode/
+.idea/
+
+# Scratch files
+clean_code.py
+
+# Database & Vector Stores
+chroma_db/
+*.db
+*.sqlite3
+
+# OS Files
+.DS_Store
+Thumbs.db
